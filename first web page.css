@@ -1,0 +1,40 @@
+
+* {
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;
+}
+html, body {
+ height: 100%;
+ width: 100%;
+}
+#i{
+    height: 100%;
+    width: 100%;
+    background-image: url(./From\ KlickPin\ CF\ Pin\ de\ GLIZZY\ TK\ en\ xd\ _\ Modelos\ de\ carros\ Autos\ Fondo\ de\ pantalla\ futbol.jpg);
+    background-size: cover;
+    background-position: center;
+
+}
+h1{
+    font-weight: 400;
+    text-transform: capitalize;
+    font-size: 100px;
+    font-style: italic;
+    color: rgb(110, 168, 238);
+    text-align: center;
+    padding-top: 8%;
+    
+}
+button{
+    display: block;
+    margin: 0 auto;
+    margin-top: 16px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: rgb(137, 112, 112);
+    color: rgb(160, 245, 41);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
