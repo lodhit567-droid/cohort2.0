@@ -1,3 +1,11 @@
+@font-face {
+    font-family: ap;
+    src: url(./sf-pro-display_semibold.woff2);
+    @font-face {
+        font-family: apple;
+        src: url(./sf-text_bold.woff2);
+    }
+}
 *{
     padding: 0;
     margin: 0;
@@ -7,58 +15,95 @@ html, body{
     width: 100%;
     box-sizing: border-box;
 }
-body{
-    height: 100px;
-    width: 100px;
+.nav{
+    height: 50px;
+    width: 100%;
+ background-color: rgb(154, 146, 146);
+  display:flex;
+    justify-content: center;
+     align-items: center;
+    gap: 20px;
+    font-family: ap;
 
-perspective: 1000px;
-padding: 20px;
-background-color: aqua;
+
 }
-
-.box1{
-    height: 300px;
-    width: 300px;
-    position: relative;
-    overflow: hidden;
-        transition: all ease 0.4sec;
-    
-    
+.nav a{
+    text-decoration: none;
+    color: white;
     
 }
-.box1 img{
+.headline{
     height: 100%;
     width: 100%;
-    object-fit: cover;
-    transition: all ease 0.4sec;
-}
-.box2 h3{
-    color: white;
-    font-size: 20px;
-    text-align: start;
-    padding-top: 10px;
-}
-.box2 h1{
-
-    color: white;
+    text-align: center;
+    padding-top: 80px;
     font-size: 30px;
-    text-align: end;
+    font-family: ap;
 }
 
-
+.button{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
     
 
-.box2{
-    height: 40%;
+
+}
+.button button{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    
+    font-size: 20px;
+    font-weight: 300;
+    cursor: pointer;
+    background-color: royalblue;
+}
+    
+.ho:hover{
+    background-color: transparent;
+    color: royalblue;
+    border: 2px solid royalblue;
+}
+#h{
+    background-image: url(https://www.apple.com/v/home/cm/images/heroes/iphone-family/hero_iphone_family__fuz5j2v5xx6y_medium.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100%;
     width: 100%;
-    background:linear-gradient(transparent,black);
-    position: absolute;
-    bottom: -40%;
-    transition: all ease 0.3sec;
 
 }
-.box1:hover .box2{
-    bottom: 0%;
+#i{
+    background-image: url(https://www.apple.com/v/home/cm/images/heroes/macbook-neo/hero_macbook_neo__gnm3snkti4a6_medium.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+}
+
+#ipad{
     
-
+    object-fit: cover;
+    object-position: center;
+    padding-top: 40px;
 }
+#ipad:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+    
+#tar{
+    background-image: url(https://www.apple.com/v/home/cm/images/heroes/ipad-air-m4/hero_ipad_air_m4__ew8k92mk1w6e_medium.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+}
+
+
+
+
+
+
+
