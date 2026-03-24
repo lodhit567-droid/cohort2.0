@@ -1,109 +1,42 @@
-@font-face {
-    font-family: ap;
-    src: url(./sf-pro-display_semibold.woff2);
-    @font-face {
-        font-family: apple;
-        src: url(./sf-text_bold.woff2);
-    }
-}
-*{
-    padding: 0;
-    margin: 0;
-}
-html, body{
-    height: 100%;
-    width: 100%;
-    box-sizing: border-box;
-}
-.nav{
-    height: 50px;
-    width: 100%;
- background-color: rgb(154, 146, 146);
-  display:flex;
-    justify-content: center;
-     align-items: center;
-    gap: 20px;
-    font-family: ap;
-
-
-}
-.nav a{
-    text-decoration: none;
-    color: white;
-    
-}
-.headline{
-    height: 100%;
-    width: 100%;
-    text-align: center;
-    padding-top: 80px;
-    font-size: 30px;
-    font-family: ap;
+* {
+  padding: 0;
+  margin: 0;
 }
 
-.button{
-    margin-top: 20px;
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    
-
-
-}
-.button button{
-    padding: 10px 20px;
-    border: none;
-    border-radius: 20px;
-    
-    font-size: 20px;
-    font-weight: 300;
-    cursor: pointer;
-    background-color: royalblue;
-}
-    
-.ho:hover{
-    background-color: transparent;
-    color: royalblue;
-    border: 2px solid royalblue;
-}
-#h{
-    background-image: url(https://www.apple.com/v/home/cm/images/heroes/iphone-family/hero_iphone_family__fuz5j2v5xx6y_medium.jpg);
-    background-position: center;
-    background-size: cover;
-    height: 100%;
-    width: 100%;
-
-}
-#i{
-    background-image: url(https://www.apple.com/v/home/cm/images/heroes/macbook-neo/hero_macbook_neo__gnm3snkti4a6_medium.jpg);
-    background-position: center;
-    background-size: cover;
-    height: 100%;
-    width: 100%;
+html, body {
+  height: 100%;
+  width: 100%;
 }
 
-#ipad{
-    
-    object-fit: cover;
-    object-position: center;
-    padding-top: 40px;
+main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  background-color: aliceblue;
 }
-#ipad:hover{
-    transform: scale(1.1);
-    transition: 0.5s;
+main section {
+  gap: 30px;
+  background-position: center;
+  background-size: cover;
+  flex-grow: 1;
+  transition: all 0.8sec cubic-bezier(0.39, 0.575, 0.565, 1);
+  cursor: pointer;
 }
-    
-#tar{
-    background-image: url(https://www.apple.com/v/home/cm/images/heroes/ipad-air-m4/hero_ipad_air_m4__ew8k92mk1w6e_medium.jpg);
-    background-position: center;
-    background-size: cover;
-    height: 100%;
-    width: 100%;
+main section:hover {
+  flex-grow: 2;
 }
-
-
-
-
-
-
-
+main section:nth-child(1) {
+  background-image: url(https://imgs.search.brave.com/jRgDN9E8zVaxuW7BxjH0fC-dQsm1ugieZqPO7RkW2aM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9waG90/b3NydXNoLmNvbS93/cC1jb250ZW50L3Vw/bG9hZHMvZG9yYWVt/b24tZHAtZG93bmxv/YWQuanBn);
+}
+main section:nth-child(2) {
+  background-image: url(https://imgs.search.brave.com/r1sXVLgckytJeyEgPI2WfsihkcSIoyFYNA-RtqPWWYc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLmdl/dHR5d2FsbHBhcGVy/cy5jb20vd3AtY29u/dGVudC91cGxvYWRz/LzIwMjIvMDcvTm9i/aXRhLUNvbXB1dGVy/LVdhbGxwYXBlci5q/cGc);
+}
+main section:nth-child(3) {
+  background-image: url(https://imgs.search.brave.com/mUHPRsN2YqMV7TD0p8vow5yO563JXgl2ZHqFHjBCi0s/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9waG90/b3Nub3cub3JnL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDI0LzA0/L25vYml0YS1zaGl6/dWthLXBob3RvXzEz/LmpwZw);
+}
+main section:nth-child(4) {
+  background-image: url(https://imgs.search.brave.com/bgoH-GEL7A0XcHgWg_FuBqnoNaoUJz2KmrpMt7MfWWE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJhY2Nlc3Mu/Y29tL2Z1bGwvMTEx/Mjk1NzMucG5n);
+}
+main section:nth-child(5) {
+  background-image: url(https://imgs.search.brave.com/vz3PBCFkmb1edEnrg6yBJGv4fpr89HspX4ElJqGwnP8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMubWVlc2hvLmNv/bS9pbWFnZXMvcHJv/ZHVjdHMvMzgzOTgx/MTEyL3RwamR4XzUx/Mi53ZWJwP3dpZHRo/PTUxMg);
+}/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,44 @@
+
+ *{
+    padding: 0;
+    margin: 0;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+
+}
+main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    background-color: aliceblue;
+ section{
+    gap: 30px;
+    background-position: center;
+    background-size: cover;
+    flex-grow: 1;
+    transition: all 0.8sec cubic-bezier(0.39, 0.575, 0.565, 1);
+    cursor: pointer;
+    }
+    section:hover{
+        flex-grow: 2;
+
+    }
+
+    section:nth-child(1){
+        background-image: url(https://imgs.search.brave.com/jRgDN9E8zVaxuW7BxjH0fC-dQsm1ugieZqPO7RkW2aM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9waG90/b3NydXNoLmNvbS93/cC1jb250ZW50L3Vw/bG9hZHMvZG9yYWVt/b24tZHAtZG93bmxv/YWQuanBn);
+    }
+    section:nth-child(2){
+        background-image: url(https://imgs.search.brave.com/r1sXVLgckytJeyEgPI2WfsihkcSIoyFYNA-RtqPWWYc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLmdl/dHR5d2FsbHBhcGVy/cy5jb20vd3AtY29u/dGVudC91cGxvYWRz/LzIwMjIvMDcvTm9i/aXRhLUNvbXB1dGVy/LVdhbGxwYXBlci5q/cGc);
+}
+   section:nth-child(3){
+    background-image: url(https://imgs.search.brave.com/mUHPRsN2YqMV7TD0p8vow5yO563JXgl2ZHqFHjBCi0s/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9waG90/b3Nub3cub3JnL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDI0LzA0/L25vYml0YS1zaGl6/dWthLXBob3RvXzEz/LmpwZw);
+   }
+   section:nth-child(4){
+    background-image: url(https://imgs.search.brave.com/bgoH-GEL7A0XcHgWg_FuBqnoNaoUJz2KmrpMt7MfWWE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJhY2Nlc3Mu/Y29tL2Z1bGwvMTEx/Mjk1NzMucG5n);
+   }
+   section:nth-child(5){
+    background-image: url(https://imgs.search.brave.com/vz3PBCFkmb1edEnrg6yBJGv4fpr89HspX4ElJqGwnP8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMubWVlc2hvLmNv/bS9pbWFnZXMvcHJv/ZHVjdHMvMzgzOTgx/MTEyL3RwamR4XzUx/Mi53ZWJwP3dpZHRo/PTUxMg);
+   }
+}
